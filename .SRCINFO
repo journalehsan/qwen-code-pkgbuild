@@ -1,17 +1,19 @@
 pkgbase = qwen-code
-	pkgdesc = cli coding agent (fork of gemini-cli)
-	pkgver = 0.5.0p0
+	pkgdesc = Qwen Code - AI-powered CLI coding agent (fork of gemini-cli)
+	pkgver = 0.6.0
 	pkgrel = 1
 	url = https://github.com/QwenLM/qwen-code
 	arch = any
 	license = Apache-2.0
 	makedepends = npm
-	depends = nodejs
-	noextract = qwen-code-0.5.0-preview.0.tgz
+	depends = nodejs bash
+	optdepends = git: for git integration
+	optdepends = python: for python-related features
 	options = !lto
 	options = !strip
 	options = !debug
-	source = https://registry.npmjs.org/@qwen-code/qwen-code/-/qwen-code-0.5.0-preview.0.tgz
-	sha256sums = 3b2b10c6312e87d91c37d1e59d427bb7cf1cf2d898a44e60567f0f30718f83f9
+	source = https://registry.npmjs.org/@qwen-code/qwen-code/-/qwen-code-0.6.0.tgz
+	sha256sums = SKIP
+	noextract = qwen-code-0.6.0.tgz
 
 pkgname = qwen-code
